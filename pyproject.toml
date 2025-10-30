@@ -1,0 +1,11 @@
+[project]
+name = "ctp-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.19.0",
+    "vnpy==4.1.0",
+    "vnpy-ctp==6.7.11.1",
+]
