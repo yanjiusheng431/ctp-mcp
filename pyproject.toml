@@ -1,11 +1,12 @@
 [project]
 name = "ctp-mcp"
 version = "0.1.0"
-description = "Add your description here"
+description = "上期技术CTP综合交易平台的MCP服务器 (vnpy_ctp)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "mcp[cli]>=1.19.0",
     "vnpy==4.1.0",
     "vnpy-ctp==6.7.11.1",
+    "python-dotenv>=1.0.0",
 ]
